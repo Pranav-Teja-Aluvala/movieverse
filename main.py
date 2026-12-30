@@ -75,6 +75,10 @@ def main():
             ui.show_history_table(history_manager.get_recent(), title="Recently Viewed")
         elif choice == "5":
             random_movie_flow(history_manager)
+        elif choice == "7":
+            ui.display_movie({"Title": "The Clockmaker’s Map (fictional sample)",
+                              "Genre": "Adventure", "Runtime": "94 min",
+                              "Plot": "A courier follows a clockmaker’s map through a city where every street keeps its own time."})
         elif choice == "6":
             ui.console.print("\n[bold cyan]Thanks for using MovieVerse. See ya![/bold cyan]")
             break

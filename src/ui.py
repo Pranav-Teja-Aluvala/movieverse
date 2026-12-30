@@ -38,13 +38,14 @@ def show_menu():
     console.print(f"[bold {PRIMARY}]3[/]  Search History")
     console.print(f"[bold {PRIMARY}]4[/]  Recently Viewed")
     console.print(f"[bold {PRIMARY}]5[/]  Random Movie")
+    console.print(f"[bold {PRIMARY}]7[/]  Preview a sample movie (offline)")
     console.print(f"[bold {PRIMARY}]6[/]  Exit")
 
     console.print()
 
     return Prompt.ask(
         "Choose an option",
-        choices=["1", "2", "3", "4", "5", "6"],
+        choices=["1", "2", "3", "4", "5", "6", "7"],
     )
 
 

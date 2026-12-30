@@ -39,5 +39,4 @@ Recommendations use curated lookup tables in `src/recommender.py`; there is no t
 
 `src/api.py` handles movie requests, `src/history.py` manages saved lists, and `src/ui.py` renders the terminal interface. `main.py` connects the menu actions.
 
-The API client currently uses an HTTP endpoint. Moving it to HTTPS and adding API-response tests are useful next improvements.
-
+Choose option 7 for an offline fictional sample without an API key. Live searches use HTTPS.

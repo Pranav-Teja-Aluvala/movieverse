@@ -10,7 +10,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 API_KEY = os.getenv("OMDB_API_KEY")
-BASE_URL = "http://www.omdbapi.com/"
+BASE_URL = "https://www.omdbapi.com/"
 
 
 class OMDbError(Exception):
@@ -40,8 +40,8 @@ def search_movie(title):
         response.raise_for_status()
     except requests.exceptions.Timeout:
         raise OMDbError("Request timed out. Check your internet connection.")
-    except requests.exceptions.RequestException as e:
-        raise OMDbError(f"Couldn't reach OMDb: {e}")
+    except requests.exceptions.RequestException:
+        raise OMDbError("Could not reach OMDb. Check your connection and try again.") from None
 
     data = response.json()
 
